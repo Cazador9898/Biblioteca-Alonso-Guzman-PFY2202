@@ -1,0 +1,78 @@
+name: getiomark Biblioteca - calidad y GitHub Pages (Semana 9)
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: biblioteca-getiomark-pages
+  cancel-in-progress: true
+jobs:
+  quality:
+    name: REST, Jest, RTL, MSW y Cypress
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Instalar dependencias
+        run: npm install --no-audit --no-fund
+      - name: ESLint
+        run: npm run lint
+      - name: Pruebas modelo y REST
+        run: npm run test:legacy
+      - name: Jest + RTL + MSW (cobertura superior a 70%)
+        run: npm test
+      - name: Guardar informe de cobertura
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: cobertura-jest-final
+          path: coverage/
+          if-no-files-found: ignore
+      - name: Cypress E2E
+        uses: cypress-io/github-action@v6
+        with:
+          install: false
+          start: npm run dev:web
+          wait-on: 'http://127.0.0.1:5173/'
+          wait-on-timeout: 120
+          browser: electron
+      - name: Guardar fallos Cypress
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: fallos-cypress-final
+          path: |
+            cypress/screenshots/
+            cypress/videos/
+          if-no-files-found: ignore
+  deploy:
+    name: Compilar y publicar GitHub Pages
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Instalar dependencias
+        env:
+          CYPRESS_INSTALL_BINARY: '0'
+        run: npm install --no-audit --no-fund
+      - name: Compilar con base del repositorio
+        run: npm run build:pages
+      - name: Verificar archivos publicados
+        run: npm run check:pages
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+      - id: deployment
+        uses: actions/deploy-pages@v4

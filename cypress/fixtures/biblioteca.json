@@ -1,0 +1,599 @@
+{
+  "biblioteca": "Lecturas para Todos",
+  "libros": [
+    {
+      "id": "lib-001",
+      "titulo": "La casa del faro",
+      "autor": "Elena Marín",
+      "isbn": "978-956-1001-101-0",
+      "genero": "Ficción",
+      "copiasTotales": 3,
+      "sinopsis": "La casa del faro presenta una lectura apasionante de ficción, ideal para lectores de nuestra biblioteca.",
+      "anio": 2011
+    },
+    {
+      "id": "lib-002",
+      "titulo": "El jardín de los silencios",
+      "autor": "Martín Herrera",
+      "isbn": "978-956-1002-102-0",
+      "genero": "Ficción",
+      "copiasTotales": 4,
+      "sinopsis": "El jardín de los silencios presenta una lectura apasionante de ficción, ideal para lectores de nuestra biblioteca.",
+      "anio": 2012
+    },
+    {
+      "id": "lib-003",
+      "titulo": "Voces al amanecer",
+      "autor": "Claudia Ríos",
+      "isbn": "978-956-1003-103-0",
+      "genero": "Ficción",
+      "copiasTotales": 5,
+      "sinopsis": "Voces al amanecer presenta una lectura apasionante de ficción, ideal para lectores de nuestra biblioteca.",
+      "anio": 2013
+    },
+    {
+      "id": "lib-004",
+      "titulo": "Las cartas de otoño",
+      "autor": "Paula Salinas",
+      "isbn": "978-956-1004-104-0",
+      "genero": "Ficción",
+      "copiasTotales": 6,
+      "sinopsis": "Las cartas de otoño presenta una lectura apasionante de ficción, ideal para lectores de nuestra biblioteca.",
+      "anio": 2014
+    },
+    {
+      "id": "lib-005",
+      "titulo": "El último andén",
+      "autor": "Ricardo León",
+      "isbn": "978-956-1005-105-0",
+      "genero": "Ficción",
+      "copiasTotales": 2,
+      "sinopsis": "El último andén presenta una lectura apasionante de ficción, ideal para lectores de nuestra biblioteca.",
+      "anio": 2015
+    },
+    {
+      "id": "lib-006",
+      "titulo": "Caminos de papel",
+      "autor": "Valeria Torres",
+      "isbn": "978-956-1006-106-0",
+      "genero": "Ficción",
+      "copiasTotales": 3,
+      "sinopsis": "Caminos de papel presenta una lectura apasionante de ficción, ideal para lectores de nuestra biblioteca.",
+      "anio": 2016
+    },
+    {
+      "id": "lib-007",
+      "titulo": "Ecos del río",
+      "autor": "Marcos Vidal",
+      "isbn": "978-956-1007-107-0",
+      "genero": "Ficción",
+      "copiasTotales": 4,
+      "sinopsis": "Ecos del río presenta una lectura apasionante de ficción, ideal para lectores de nuestra biblioteca.",
+      "anio": 2017
+    },
+    {
+      "id": "lib-008",
+      "titulo": "Órbita perdida",
+      "autor": "Natalia Campos",
+      "isbn": "978-956-1008-108-0",
+      "genero": "Ciencia ficción",
+      "copiasTotales": 5,
+      "sinopsis": "Órbita perdida presenta una lectura apasionante de ciencia ficción, ideal para lectores de nuestra biblioteca.",
+      "anio": 2018
+    },
+    {
+      "id": "lib-009",
+      "titulo": "Horizonte de Titanio",
+      "autor": "Andrés Silva",
+      "isbn": "978-956-1009-109-0",
+      "genero": "Ciencia ficción",
+      "copiasTotales": 6,
+      "sinopsis": "Horizonte de Titanio presenta una lectura apasionante de ciencia ficción, ideal para lectores de nuestra biblioteca.",
+      "anio": 2019
+    },
+    {
+      "id": "lib-010",
+      "titulo": "Bitácora 2049",
+      "autor": "Gabriel Soto",
+      "isbn": "978-956-1010-110-0",
+      "genero": "Ciencia ficción",
+      "copiasTotales": 2,
+      "sinopsis": "Bitácora 2049 presenta una lectura apasionante de ciencia ficción, ideal para lectores de nuestra biblioteca.",
+      "anio": 2020
+    },
+    {
+      "id": "lib-011",
+      "titulo": "La ciudad de las lunas",
+      "autor": "Javiera Morales",
+      "isbn": "978-956-1011-111-0",
+      "genero": "Ciencia ficción",
+      "copiasTotales": 3,
+      "sinopsis": "La ciudad de las lunas presenta una lectura apasionante de ciencia ficción, ideal para lectores de nuestra biblioteca.",
+      "anio": 2021
+    },
+    {
+      "id": "lib-012",
+      "titulo": "Protocolo Aurora",
+      "autor": "Diego Paredes",
+      "isbn": "978-956-1012-112-0",
+      "genero": "Ciencia ficción",
+      "copiasTotales": 4,
+      "sinopsis": "Protocolo Aurora presenta una lectura apasionante de ciencia ficción, ideal para lectores de nuestra biblioteca.",
+      "anio": 2022
+    },
+    {
+      "id": "lib-013",
+      "titulo": "Misión Andrómeda",
+      "autor": "Francisca Lara",
+      "isbn": "978-956-1013-113-0",
+      "genero": "Ciencia ficción",
+      "copiasTotales": 5,
+      "sinopsis": "Misión Andrómeda presenta una lectura apasionante de ciencia ficción, ideal para lectores de nuestra biblioteca.",
+      "anio": 2023
+    },
+    {
+      "id": "lib-014",
+      "titulo": "La llave de medianoche",
+      "autor": "Clara Muñoz",
+      "isbn": "978-956-1014-114-0",
+      "genero": "Misterio",
+      "copiasTotales": 6,
+      "sinopsis": "La llave de medianoche presenta una lectura apasionante de misterio, ideal para lectores de nuestra biblioteca.",
+      "anio": 2024
+    },
+    {
+      "id": "lib-015",
+      "titulo": "El caso de la estación",
+      "autor": "Tomás Pérez",
+      "isbn": "978-956-1015-115-0",
+      "genero": "Misterio",
+      "copiasTotales": 2,
+      "sinopsis": "El caso de la estación presenta una lectura apasionante de misterio, ideal para lectores de nuestra biblioteca.",
+      "anio": 2025
+    },
+    {
+      "id": "lib-016",
+      "titulo": "La sombra del archivo",
+      "autor": "Camila Vega",
+      "isbn": "978-956-1016-116-0",
+      "genero": "Misterio",
+      "copiasTotales": 3,
+      "sinopsis": "La sombra del archivo presenta una lectura apasionante de misterio, ideal para lectores de nuestra biblioteca.",
+      "anio": 2010
+    },
+    {
+      "id": "lib-017",
+      "titulo": "El visitante oculto",
+      "autor": "Pablo Soto",
+      "isbn": "978-956-1017-117-0",
+      "genero": "Misterio",
+      "copiasTotales": 4,
+      "sinopsis": "El visitante oculto presenta una lectura apasionante de misterio, ideal para lectores de nuestra biblioteca.",
+      "anio": 2011
+    },
+    {
+      "id": "lib-018",
+      "titulo": "Los siete relojes",
+      "autor": "Daniela Castro",
+      "isbn": "978-956-1018-118-0",
+      "genero": "Misterio",
+      "copiasTotales": 5,
+      "sinopsis": "Los siete relojes presenta una lectura apasionante de misterio, ideal para lectores de nuestra biblioteca.",
+      "anio": 2012
+    },
+    {
+      "id": "lib-019",
+      "titulo": "La última pista",
+      "autor": "Mario Fuentes",
+      "isbn": "978-956-1019-119-0",
+      "genero": "Misterio",
+      "copiasTotales": 6,
+      "sinopsis": "La última pista presenta una lectura apasionante de misterio, ideal para lectores de nuestra biblioteca.",
+      "anio": 2013
+    },
+    {
+      "id": "lib-020",
+      "titulo": "Crónicas del Pacífico",
+      "autor": "Isabel Donoso",
+      "isbn": "978-956-1020-120-0",
+      "genero": "Historia",
+      "copiasTotales": 2,
+      "sinopsis": "Crónicas del Pacífico presenta una lectura apasionante de historia, ideal para lectores de nuestra biblioteca.",
+      "anio": 2014
+    },
+    {
+      "id": "lib-021",
+      "titulo": "Rutas de la cordillera",
+      "autor": "Jorge Escobar",
+      "isbn": "978-956-1021-121-0",
+      "genero": "Historia",
+      "copiasTotales": 3,
+      "sinopsis": "Rutas de la cordillera presenta una lectura apasionante de historia, ideal para lectores de nuestra biblioteca.",
+      "anio": 2015
+    },
+    {
+      "id": "lib-022",
+      "titulo": "Historias de Valparaíso",
+      "autor": "Emilia Saavedra",
+      "isbn": "978-956-1022-122-0",
+      "genero": "Historia",
+      "copiasTotales": 4,
+      "sinopsis": "Historias de Valparaíso presenta una lectura apasionante de historia, ideal para lectores de nuestra biblioteca.",
+      "anio": 2016
+    },
+    {
+      "id": "lib-023",
+      "titulo": "Memorias del desierto",
+      "autor": "César Tapia",
+      "isbn": "978-956-1023-123-0",
+      "genero": "Historia",
+      "copiasTotales": 5,
+      "sinopsis": "Memorias del desierto presenta una lectura apasionante de historia, ideal para lectores de nuestra biblioteca.",
+      "anio": 2017
+    },
+    {
+      "id": "lib-024",
+      "titulo": "Viajes por el siglo XIX",
+      "autor": "Laura Bravo",
+      "isbn": "978-956-1024-124-0",
+      "genero": "Historia",
+      "copiasTotales": 6,
+      "sinopsis": "Viajes por el siglo XIX presenta una lectura apasionante de historia, ideal para lectores de nuestra biblioteca.",
+      "anio": 2018
+    },
+    {
+      "id": "lib-025",
+      "titulo": "Los mapas del tiempo",
+      "autor": "Ignacio Núñez",
+      "isbn": "978-956-1025-125-0",
+      "genero": "Historia",
+      "copiasTotales": 2,
+      "sinopsis": "Los mapas del tiempo presenta una lectura apasionante de historia, ideal para lectores de nuestra biblioteca.",
+      "anio": 2019
+    },
+    {
+      "id": "lib-026",
+      "titulo": "El bosque de las estrellas",
+      "autor": "Sofía Rojas",
+      "isbn": "978-956-1026-126-0",
+      "genero": "Fantasía",
+      "copiasTotales": 3,
+      "sinopsis": "El bosque de las estrellas presenta una lectura apasionante de fantasía, ideal para lectores de nuestra biblioteca.",
+      "anio": 2020
+    },
+    {
+      "id": "lib-027",
+      "titulo": "La torre de cristal",
+      "autor": "Felipe Barría",
+      "isbn": "978-956-1027-127-0",
+      "genero": "Fantasía",
+      "copiasTotales": 4,
+      "sinopsis": "La torre de cristal presenta una lectura apasionante de fantasía, ideal para lectores de nuestra biblioteca.",
+      "anio": 2021
+    },
+    {
+      "id": "lib-028",
+      "titulo": "El guardián de las mareas",
+      "autor": "Pía Cortés",
+      "isbn": "978-956-1028-128-0",
+      "genero": "Fantasía",
+      "copiasTotales": 5,
+      "sinopsis": "El guardián de las mareas presenta una lectura apasionante de fantasía, ideal para lectores de nuestra biblioteca.",
+      "anio": 2022
+    },
+    {
+      "id": "lib-029",
+      "titulo": "El pacto del dragón",
+      "autor": "Cristóbal Araya",
+      "isbn": "978-956-1029-129-0",
+      "genero": "Fantasía",
+      "copiasTotales": 6,
+      "sinopsis": "El pacto del dragón presenta una lectura apasionante de fantasía, ideal para lectores de nuestra biblioteca.",
+      "anio": 2023
+    },
+    {
+      "id": "lib-030",
+      "titulo": "Reinos de ceniza",
+      "autor": "Josefina Peña",
+      "isbn": "978-956-1030-130-0",
+      "genero": "Fantasía",
+      "copiasTotales": 2,
+      "sinopsis": "Reinos de ceniza presenta una lectura apasionante de fantasía, ideal para lectores de nuestra biblioteca.",
+      "anio": 2024
+    },
+    {
+      "id": "lib-031",
+      "titulo": "La brújula encantada",
+      "autor": "Matías Godoy",
+      "isbn": "978-956-1031-131-0",
+      "genero": "Fantasía",
+      "copiasTotales": 3,
+      "sinopsis": "La brújula encantada presenta una lectura apasionante de fantasía, ideal para lectores de nuestra biblioteca.",
+      "anio": 2025
+    },
+    {
+      "id": "lib-032",
+      "titulo": "Ciencia para curiosos",
+      "autor": "Patricia Gómez",
+      "isbn": "978-956-1032-132-0",
+      "genero": "Divulgación",
+      "copiasTotales": 4,
+      "sinopsis": "Ciencia para curiosos presenta una lectura apasionante de divulgación, ideal para lectores de nuestra biblioteca.",
+      "anio": 2010
+    },
+    {
+      "id": "lib-033",
+      "titulo": "El universo cotidiano",
+      "autor": "Sebastián Vera",
+      "isbn": "978-956-1033-133-0",
+      "genero": "Divulgación",
+      "copiasTotales": 5,
+      "sinopsis": "El universo cotidiano presenta una lectura apasionante de divulgación, ideal para lectores de nuestra biblioteca.",
+      "anio": 2011
+    },
+    {
+      "id": "lib-034",
+      "titulo": "Naturaleza y cambio",
+      "autor": "Carolina Reyes",
+      "isbn": "978-956-1034-134-0",
+      "genero": "Divulgación",
+      "copiasTotales": 6,
+      "sinopsis": "Naturaleza y cambio presenta una lectura apasionante de divulgación, ideal para lectores de nuestra biblioteca.",
+      "anio": 2012
+    },
+    {
+      "id": "lib-035",
+      "titulo": "Matemáticas sin miedo",
+      "autor": "Eduardo Jara",
+      "isbn": "978-956-1035-135-0",
+      "genero": "Divulgación",
+      "copiasTotales": 2,
+      "sinopsis": "Matemáticas sin miedo presenta una lectura apasionante de divulgación, ideal para lectores de nuestra biblioteca.",
+      "anio": 2013
+    },
+    {
+      "id": "lib-036",
+      "titulo": "Mentes que crean",
+      "autor": "Daniela Flores",
+      "isbn": "978-956-1036-136-0",
+      "genero": "Divulgación",
+      "copiasTotales": 3,
+      "sinopsis": "Mentes que crean presenta una lectura apasionante de divulgación, ideal para lectores de nuestra biblioteca.",
+      "anio": 2014
+    },
+    {
+      "id": "lib-037",
+      "titulo": "Claves del planeta",
+      "autor": "Hernán Cáceres",
+      "isbn": "978-956-1037-137-0",
+      "genero": "Divulgación",
+      "copiasTotales": 4,
+      "sinopsis": "Claves del planeta presenta una lectura apasionante de divulgación, ideal para lectores de nuestra biblioteca.",
+      "anio": 2015
+    }
+  ],
+  "usuarios": [
+    {
+      "id": "usr-001",
+      "nombre": "Ana González",
+      "correo": "ana.gonzalez@ejemplo.cl"
+    },
+    {
+      "id": "usr-002",
+      "nombre": "Roberto Silva",
+      "correo": "roberto.silva@ejemplo.cl"
+    },
+    {
+      "id": "usr-003",
+      "nombre": "María Fernández",
+      "correo": "maria.fernandez@ejemplo.cl"
+    },
+    {
+      "id": "usr-004",
+      "nombre": "Camilo Torres",
+      "correo": "camilo.torres@ejemplo.cl"
+    },
+    {
+      "id": "usr-005",
+      "nombre": "Paula Martínez",
+      "correo": "paula.martinez@ejemplo.cl"
+    },
+    {
+      "id": "usr-006",
+      "nombre": "Daniel Soto",
+      "correo": "daniel.soto@ejemplo.cl"
+    },
+    {
+      "id": "usr-007",
+      "nombre": "Fernanda Rojas",
+      "correo": "fernanda.rojas@ejemplo.cl"
+    },
+    {
+      "id": "usr-008",
+      "nombre": "Javier López",
+      "correo": "javier.lopez@ejemplo.cl"
+    },
+    {
+      "id": "usr-009",
+      "nombre": "Natalia Pérez",
+      "correo": "natalia.perez@ejemplo.cl"
+    },
+    {
+      "id": "usr-010",
+      "nombre": "Cristóbal Díaz",
+      "correo": "cristobal.diaz@ejemplo.cl"
+    },
+    {
+      "id": "usr-011",
+      "nombre": "Carolina Vidal",
+      "correo": "carolina.vidal@ejemplo.cl"
+    },
+    {
+      "id": "usr-012",
+      "nombre": "Felipe Herrera",
+      "correo": "felipe.herrera@ejemplo.cl"
+    }
+  ],
+  "prestamos": [
+    {
+      "id": "pre-001",
+      "libroId": "lib-001",
+      "usuarioId": "usr-001",
+      "fechaPrestamo": "2026-12-02",
+      "fechaDevolucion": "2027-01-04",
+      "estado": "activo"
+    },
+    {
+      "id": "pre-002",
+      "libroId": "lib-001",
+      "usuarioId": "usr-003",
+      "fechaPrestamo": "2026-12-03",
+      "fechaDevolucion": "2027-01-05",
+      "estado": "activo"
+    },
+    {
+      "id": "pre-003",
+      "libroId": "lib-002",
+      "usuarioId": "usr-002",
+      "fechaPrestamo": "2026-12-04",
+      "fechaDevolucion": "2027-01-06",
+      "estado": "activo"
+    },
+    {
+      "id": "pre-004",
+      "libroId": "lib-003",
+      "usuarioId": "usr-004",
+      "fechaPrestamo": "2026-12-05",
+      "fechaDevolucion": "2027-01-07",
+      "estado": "activo"
+    },
+    {
+      "id": "pre-005",
+      "libroId": "lib-005",
+      "usuarioId": "usr-005",
+      "fechaPrestamo": "2026-12-06",
+      "fechaDevolucion": "2027-01-08",
+      "estado": "activo"
+    },
+    {
+      "id": "pre-006",
+      "libroId": "lib-007",
+      "usuarioId": "usr-006",
+      "fechaPrestamo": "2026-12-07",
+      "fechaDevolucion": "2027-01-09",
+      "estado": "activo"
+    },
+    {
+      "id": "pre-007",
+      "libroId": "lib-008",
+      "usuarioId": "usr-007",
+      "fechaPrestamo": "2026-12-08",
+      "fechaDevolucion": "2027-01-10",
+      "estado": "activo"
+    },
+    {
+      "id": "pre-008",
+      "libroId": "lib-009",
+      "usuarioId": "usr-008",
+      "fechaPrestamo": "2026-12-09",
+      "fechaDevolucion": "2027-01-11",
+      "estado": "activo"
+    },
+    {
+      "id": "pre-009",
+      "libroId": "lib-010",
+      "usuarioId": "usr-009",
+      "fechaPrestamo": "2026-12-10",
+      "fechaDevolucion": "2027-01-12",
+      "estado": "activo"
+    },
+    {
+      "id": "pre-010",
+      "libroId": "lib-012",
+      "usuarioId": "usr-010",
+      "fechaPrestamo": "2026-12-11",
+      "fechaDevolucion": "2027-01-13",
+      "estado": "activo"
+    },
+    {
+      "id": "pre-011",
+      "libroId": "lib-013",
+      "usuarioId": "usr-011",
+      "fechaPrestamo": "2026-12-12",
+      "fechaDevolucion": "2027-01-14",
+      "estado": "activo"
+    },
+    {
+      "id": "pre-012",
+      "libroId": "lib-015",
+      "usuarioId": "usr-012",
+      "fechaPrestamo": "2026-12-13",
+      "fechaDevolucion": "2027-01-03",
+      "estado": "activo"
+    },
+    {
+      "id": "pre-013",
+      "libroId": "lib-020",
+      "usuarioId": "usr-002",
+      "fechaPrestamo": "2026-12-14",
+      "fechaDevolucion": "2027-01-04",
+      "estado": "activo"
+    },
+    {
+      "id": "pre-014",
+      "libroId": "lib-021",
+      "usuarioId": "usr-005",
+      "fechaPrestamo": "2026-12-01",
+      "fechaDevolucion": "2027-01-05",
+      "estado": "activo"
+    },
+    {
+      "id": "pre-015",
+      "libroId": "lib-025",
+      "usuarioId": "usr-006",
+      "fechaPrestamo": "2026-12-02",
+      "fechaDevolucion": "2027-01-06",
+      "estado": "activo"
+    },
+    {
+      "id": "pre-016",
+      "libroId": "lib-030",
+      "usuarioId": "usr-007",
+      "fechaPrestamo": "2026-12-03",
+      "fechaDevolucion": "2027-01-07",
+      "estado": "activo"
+    },
+    {
+      "id": "pre-017",
+      "libroId": "lib-032",
+      "usuarioId": "usr-009",
+      "fechaPrestamo": "2026-12-04",
+      "fechaDevolucion": "2027-01-08",
+      "estado": "activo"
+    },
+    {
+      "id": "pre-018",
+      "libroId": "lib-036",
+      "usuarioId": "usr-001",
+      "fechaPrestamo": "2026-12-05",
+      "fechaDevolucion": "2027-01-09",
+      "estado": "activo"
+    },
+    {
+      "id": "pre-019",
+      "libroId": "lib-037",
+      "usuarioId": "usr-004",
+      "fechaPrestamo": "2026-12-06",
+      "fechaDevolucion": "2027-01-10",
+      "estado": "activo"
+    }
+  ],
+  "generos": [
+    "Ficción",
+    "Ciencia ficción",
+    "Misterio",
+    "Historia",
+    "Fantasía",
+    "Divulgación"
+  ]
+}

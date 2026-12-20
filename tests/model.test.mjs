@@ -1,0 +1,12 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {listBooks,limitByGenre,getBook,getUser,listUsers,summary,activeLoans} from '../src/domain/library.js';
+import {createMockApiServer} from '../server/mock-api.mjs';
+const data=JSON.parse(readFileSync(new URL('../server/data/biblioteca.json',import.meta.url),'utf8'));
+test('los ejemplares prestados y disponibles cuadran',()=>{for(const b of listBooks(data)){assert.equal(b.copiasPrestadas+b.copiasDisponibles,b.copiasTotales);assert.ok(b.copiasDisponibles>=0);}});
+test('filtrado no modifica el inventario original',()=>{const n=data.libros.length;assert.ok(listBooks(data,'Misterio').every(x=>x.genero==='Misterio'));assert.equal(data.libros.length,n);});
+test('se limita a 10 títulos por género',()=>{const titles=limitByGenre(listBooks(data),10);const c={};for(const b of titles){c[b.genero]=(c[b.genero]||0)+1;assert.ok(c[b.genero]<=10);}});
+test('todas las relaciones de préstamos son válidas',()=>{for(const loan of activeLoans(data)){assert.ok(getBook(data,loan.libroId));assert.ok(getUser(data,loan.usuarioId));}assert.equal(listUsers(data).length,data.usuarios.length);});
+test('resumen coincide con datos del mock',()=>{assert.equal(summary(data).prestamosActivos,data.prestamos.length);assert.equal(summary(data).usuarios,data.usuarios.length);});
+test('API REST responde libros y rechaza escrituras',async()=>{const server=createMockApiServer();await new Promise(r=>server.listen(0,'127.0.0.1',r));try{const base=`http://127.0.0.1:${server.address().port}`;const response=await fetch(base+'/api/libros?genero=Fantas%C3%ADa');const body=await response.json();assert.equal(response.status,200);assert.ok(body.data.every(b=>b.genero==='Fantasía'));assert.equal((await fetch(base+'/api/libros',{method:'DELETE'})).status,405);assert.equal((await fetch(base+'/api/incorrecto')).status,404);}finally{await new Promise(r=>server.close(r));}});
